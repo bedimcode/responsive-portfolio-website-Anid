@@ -1,9 +1,9 @@
 ========== NAV ==========
 .nav__logo
-Anid
+Jahanvi
 
 .nav__link
-About Us - Projects - Contact
+Experience - Projects - Language - Skills - Contact
 
 
 ========== HOME ==========
@@ -11,7 +11,7 @@ About Us - Projects - Contact
 Hello, I'm
 
 .home__name
-Anid <br> Wrooks
+Jahanvi <br> Wrooks
 
 .home__split
 Creative
